@@ -1,0 +1,6 @@
+{
+  "name": "GCPSC 3D Campus",
+  "description": "Interactive 3D virtual tour of Gazipur Cantonment Public School and College (GCPSC) featuring the main courtyard building, skybridge, 6-story red-brick college building, classrooms, and campus grounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
